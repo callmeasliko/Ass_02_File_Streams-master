@@ -1,0 +1,7 @@
+
+000001 Pipeweed                            Long Bottom Leaf                                                             600.00                                                      400.00
+000002 Mushrooms                           Farmer Took's Finest                                                         125.00
+000003 Mithril                             Enchanted Dwarven Armor                                                      3000.00
+000004  Water-melon                         Fruit                                                                        5.00
+000005  Potato                              Vegetable                                                                    2.00
+000006  Water                               Drink                                                                        3.00
